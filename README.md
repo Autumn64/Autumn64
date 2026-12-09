@@ -2,8 +2,10 @@
   <img src="https://raw.githubusercontent.com/Autumn64/Autumn64/refs/heads/main/assets/logos/autumn64_logo.png" width="400"/>
 </div>
 
+<br><br>
+
 <div id="main-badges" align="center">
-  <a href="https://openfollow.social/@autumn64@mast.lat" target="_blank">
+  <a href="https://mast.lat/@autumn64" target="_blank">
     <img src="https://raw.githubusercontent.com/Autumn64/Autumn64/refs/heads/main/assets/badges/MASTODON.svg" alt="Mastodon"/>
   </a>
   <a href="https://www.youtube.com/@autumn_64" target="_blank">
