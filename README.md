@@ -61,7 +61,7 @@ Hi! I'm Elizabeth, a Computer Engineer and a Software Developer from México �
 ### 🐧 My favourite Linux distros:
 
 <div id="distros" align="center">
-  <img src="https://raw.githubusercontent.com/Autumn64/Autumn64/refs/heads/main/assets/logos/VOID.svg" title="Void Linux" alt="Void Linux" height="60"/>
+  <img src="https://raw.githubusercontent.com/Autumn64/Autumn64/refs/heads/main/assets/logos/VOID.png" title="Void Linux" alt="Void Linux" height="60"/>
   <img src="https://raw.githubusercontent.com/Autumn64/Autumn64/refs/heads/main/assets/logos/DEBIAN.svg" title="Debian" alt="Debian" height="60"/>
   <img src="https://raw.githubusercontent.com/Autumn64/Autumn64/refs/heads/main/assets/logos/ARCH.svg" title="Arch Linux" alt="Arch Linux" height="60"/>
 </div>
